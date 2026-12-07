@@ -1,0 +1,16 @@
+#include <stdio.h>
+
+int main() {
+    int a = 10;
+    int *p = &a;
+
+    int b = 30;
+    int *q = &b;
+
+    printf("Addition : %d\n", *p + *q);
+    printf("Sub : %d\n", *p - *q);
+    printf("Div : %d\n", *p / *q);
+    printf("Mul : %d\n", *p * *q);
+
+    return 0;
+}
